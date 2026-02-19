@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main{
+    /* position: relative; */
+    display: flex;
+    /* align-items: center; */
+    background-color: yellow;
+    height: 100vh;
+}
+
+.left{
+    width: 20px;
+    height: 150px;
+    background: linear-gradient(to bottom, rgb(255, 0, 200),rgb(0, 255, 17), rgb(0, 183, 255));
+    animation: left 1s linear infinite;
+    animation-direction: alternate;
+}
+
+.right{
+    width: 20px;
+    height: 150px;
+    background-color: red;
+    justify-content: end;
+    display: flex;
+    margin-left: auto;
+    align-items: end;
+    /* position: absolute; */
+    /* align-items: center; */
+    animation: right 1s linear infinite;
+    animation-direction: alternate;
+}
+
+.ball{
+    width: 50px;
+    height: 50px;
+    background-color: blue;
+    border-radius: 50%;
+    animation: ball 10s linear infinite;
+    animation-direction: alternate;
+}
+
+@media (max-width: 768px) {
+    @keyframes ball{
+    0%{
+        transform: translate(0px, 20px);
+    }
+    100%{
+        transform: translate(760px, 220px);
+    }
+    }
+    
+}
+
+@keyframes ball{
+    0%{
+        transform: translate(0px, 20px);
+    }
+    10%{
+        transform: translate(1440px, 40px);
+    }
+    20%{
+        transform: translate(0px, 60px);
+    }
+    30%{
+        transform: translate(1440px, 80px);
+    }
+    40%{
+        transform: translate(0px, 100px);
+    }
+    50%{
+        transform: translate(1440px, 120px);
+    }
+    60%{
+        transform: translate(0px, 140px);
+    }
+    70%{
+        transform: translate(1440px, 160px);
+    }
+    80%{
+        transform: translate(0px, 180px);
+    }
+    90%{
+        transform: translate(1440px, 200px);
+    }
+    100%{
+        transform: translate(0px, 220px);
+    }
+}
+
+@keyframes left{
+    0%{
+        transform: translateY(0px);
+    }
+    100%{
+        transform: translateY(600px);
+     
+}
+}
+@keyframes right{
+    0%{
+        transform: translateY(0px);
+    }
+    100%{
+        transform: translateY(-600px);
+     
+}
+}
+
+.main-right{
+    display: flex;
+    justify-content: end;
+    margin-left: auto;
+    align-items: end;
+}

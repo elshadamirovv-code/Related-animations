@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main{
+    display: flex;
+    width: 100%;
+    height: 100vh;
+}
+
+.left-side img{
+    width: 100%;
+    height: 735px;
+}
+
+.left-side{
+    display: flex;
+    position: relative;
+}
+
+.left-side h1{
+    position: absolute;
+    transform: translate(30%, 350%);
+    font-size: 80px;
+    color: rgb(200, 34, 34);
+    font-family: 'Poppins', sans-serif;
+    z-index: 1;
+}
+
+.btn{
+    position: absolute;
+    transform: translate(300%, 1000%);
+    padding: 10px 20px;
+    /* background-color: rgb(200, 34, 34); */
+    background-color: transparent;
+    color: white;
+    font-size: 20px;
+    font-family: 'Poppins', sans-serif;
+    border: 2px solid white;
+    cursor: pointer;
+}
+
+.right-side{
+    display: flex;
+    position: relative;
+}
+
+.right-side img{
+    width: 100%;
+    height: 735px;
+    justify-items: end;
+}
+
+.right-side h1{
+    position: absolute;
+    transform: translate(25%, 350%);
+    font-size: 80px;
+    color: rgb(200, 34, 34);
+    font-family: 'Poppins', sans-serif;
+    z-index: 1;
+}
+
+.right-side .btn2{
+    position: absolute;
+    transform: translate(900%, 1000%);
+    padding: 10px 20px;
+    background-color: rgb(200, 34, 34);
+    color: white;
+    font-size: 20px;
+    font-family: 'Poppins', sans-serif;
+    border: none;
+    cursor: pointer;
+}
+
+.left-side .btn:hover, .right-side .btn:hover{
+    background-color: rgb(255, 0, 0);
+    border: 2px solid rgb(255, 0, 0);
+}
+
+.left-side :hover{
+    width: 110%;
+    z-index: 1;
+}
